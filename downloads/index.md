@@ -13,6 +13,11 @@ title: Загрузки
 
 >Имиджи NapiLinux, Debian, Armbian, OpenWRT, ROSA.
 
+## NapiConfig
+- **[NapiConfig](/downloads/napiconfig/)** - веб-интерфейс для настройки и мониторинга устройств: датчики, графики, сеть, шлюзы Modbus и SNMP.
+
+>Пакет для Armbian, Debian и Ubuntu (arm64, x86_64), встроен в NapiLinux.
+
 ## Утилиты
 - **[Napi Discovery](/downloads/napi-discover/)** - поиск плат NAPI в сети, SSH и консоль UART для Windows и Linux.
 

@@ -12,6 +12,10 @@ export default function NapiActualBlock() {
 
       <ul className={styles.list}>
         <li>
+          <b className={styles.accent}><a href="/downloads/napiconfig/">NapiConfig теперь и для Armbian, Debian, Ubuntu</a></b>{" "}
+          — ставится одним пакетом на arm64 и x86_64, в NapiLinux по-прежнему встроен
+        </li>
+        <li>
           <b className={styles.accent}><a href="/docs/computers/napi-m/">Новая плата NAPI-M</a></b>{" "}
           — RK3562, Gigabit Ethernet, MIPI DSI/CSI. Принимаем заявки на тестирование
         </li>
