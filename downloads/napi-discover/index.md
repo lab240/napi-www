@@ -2,7 +2,7 @@
 sidebar_position: 7
 title: Napi Discovery
 description: "napi-discover - утилита для Windows и Linux: находит платы NAPI в сети, показывает их IP, открывает SSH и консоль UART, запоминает платы и открывает сервисы NAPI в браузере."
-keywords: [napi-discover, Napi Discovery, поиск NAPI в сети, IP адрес, SSH, UART консоль, Windows, Linux, NapiLinux, Armbian, napi-avahi]
+keywords: [napi-discover, Napi Discovery, поиск NAPI в сети, IP адрес, SSH, UART консоль, Windows, Linux, NapiLinux, Armbian, napi-discovery, napi-avahi]
 ---
 
 # Napi Discovery: как найти NAPI в сети
@@ -15,11 +15,11 @@ keywords: [napi-discover, Napi Discovery, поиск NAPI в сети, IP адр
 
 | Система | Файл |
 |---|---|
-| Windows 10/11 | [napi-discover.exe](https://github.com/lab240/napi-avahi/releases/latest/download/napi-discover.exe) |
-| Linux (ПК, x86_64) | [napi-discover-linux-amd64](https://github.com/lab240/napi-avahi/releases/latest/download/napi-discover-linux-amd64) |
-| Linux (ARM, arm64) | [napi-discover-linux-arm64](https://github.com/lab240/napi-avahi/releases/latest/download/napi-discover-linux-arm64) |
+| Windows 10/11 | [napi-discover.exe](https://github.com/lab240/napi-discovery/releases/latest/download/napi-discover.exe) |
+| Linux (ПК, x86_64) | [napi-discover-linux-amd64](https://github.com/lab240/napi-discovery/releases/latest/download/napi-discover-linux-amd64) |
+| Linux (ARM, arm64) | [napi-discover-linux-arm64](https://github.com/lab240/napi-discovery/releases/latest/download/napi-discover-linux-arm64) |
 
-Все файлы и описание: [последний релиз на GitHub](https://github.com/lab240/napi-avahi/releases/latest). Исходный код: [github.com/lab240/napi-avahi](https://github.com/lab240/napi-avahi).
+Все файлы и описание: [последний релиз на GitHub](https://github.com/lab240/napi-discovery/releases/latest). Исходный код: [github.com/lab240/napi-discovery](https://github.com/lab240/napi-discovery).
 
 В Linux после скачивания сделайте файл исполняемым и запустите его:
 
