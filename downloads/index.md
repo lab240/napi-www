@@ -21,6 +21,11 @@ title: Загрузки
 ## Утилиты
 - **[Napi Discovery](/downloads/napi-discover/)** - поиск плат NAPI в сети, SSH и консоль UART для Windows и Linux.
 
+## Репозиторий пакетов
+- **[Репозиторий repo.napilab.ru](/downloads/repo/)** - APT-репозиторий: NapiConfig, Telegraf, InfluxDB, шлюзы Modbus, утилиты для плат NAPI.
+
+>Debian, Ubuntu, Armbian; arm64 и amd64.
+
 ## GitHub репозитории
 - **[GitHub репозитории](/downloads/github/)** - исходный код и инструменты от команды NapiLab.
 
