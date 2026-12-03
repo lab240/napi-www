@@ -65,6 +65,15 @@ export default function NapiInfoBlock() {
   <ul className={styles.list}>
     <li>
       <b className={styles.accent}>
+        <a href="https://habr.com/ru/companies/meta-catalog/articles/1114868/" target="_blank" rel="noreferrer">
+          Промышленный L2-коммутатор на Linux
+        </a>
+      </b>{" "}
+      Napi-Slot, кольцо MRP и время PTP (Хабр)
+    </li>
+
+    <li>
+      <b className={styles.accent}>
         <a href="https://habr.com/ru/companies/meta-catalog/articles/1108544/" target="_blank" rel="noreferrer">
           Шлюз Modbus на длинных линиях
         </a>
