@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunknapi_www||=[]).push([[18719],{8518(s){s.exports=JSON.parse('{"name":"docusaurus-plugin-content-blog","id":"recipes"}')}}]);
