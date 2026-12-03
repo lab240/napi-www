@@ -12,6 +12,10 @@ export default function NapiActualBlock() {
 
       <ul className={styles.list}>
         <li>
+          <b className={styles.accent}><a href="/blog/napi-m-first-tests">NAPI-M: первые тесты</a></b>{" "}
+          — запустили DSI-дисплей для Raspberry Pi, проверили Ethernet, USB, питание и eMMC
+        </li>
+        <li>
           <b className={styles.accent}><a href="/downloads/napiconfig/">NapiConfig теперь и для Armbian, Debian, Ubuntu</a></b>{" "}
           — ставится одним пакетом на arm64 и x86_64, в NapiLinux по-прежнему встроен
         </li>

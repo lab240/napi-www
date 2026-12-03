@@ -5,6 +5,12 @@ sidebar_position: 20
 
 # Как найти NAPI по IP
 
+:::tip Самый простой способ: Napi Discovery
+**[Napi Discovery](/downloads/napi-discover/)** — наша бесплатная утилита для Windows и Linux. Она сама находит платы NAPI в сети и показывает их IP. Прямо из программы можно зайти на плату по SSH или через консоль UART.
+
+Скачать и посмотреть описание: [Napi Discovery](/downloads/napi-discover/). Исходный код: [github.com/lab240/napi-discovery](https://github.com/lab240/napi-discovery).
+:::
+
 Так как у NAPI P\C\S нет дисплея, то часто возникает вопрос при подключении в сеть, какой IP получило устройство ? Вопрос этот не праздный и мы в этой статье продемонстрируем как найти IP, если он выдан по DHCP службой (как правило, это роутер типа Mikrotik \ Keenetic, но может быть и выделенный DHCP-сервер).
 
 ## Если есть доступ к роутеру\DHCP-серверу
