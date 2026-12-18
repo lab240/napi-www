@@ -4,7 +4,7 @@ title: Поиск неисправности в стойке ЦОД NAPI2 ана
 authors: dmn
 description: Практический кейс применения NAPI2 с NapiLinux для
   диагностики нестабильной работы управляемых PDU в стойке ЦОД
-tags: [exagate, elemy, snmp, grafana, telegraf, influxdb, napilinux, modbus]
+tags: [elemy, snmp, grafana, telegraf, influxdb, napilinux, modbus]
 ---
 
 # Поиск неисправности в стойке ЦОД: NAPI2 анализирует работу PDU
