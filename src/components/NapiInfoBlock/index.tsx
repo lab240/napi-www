@@ -65,6 +65,24 @@ export default function NapiInfoBlock() {
   <ul className={styles.list}>
     <li>
       <b className={styles.accent}>
+        <a href="https://habr.com/ru/companies/meta-catalog/articles/1117056/" target="_blank" rel="noreferrer">
+          FreeBSD на NAPI2
+        </a>
+      </b>{" "}
+      Claude портировал систему за три вечера (Хабр)
+    </li>
+
+    <li>
+      <b className={styles.accent}>
+        <a href="https://habr.com/ru/companies/meta-catalog/articles/1116616/" target="_blank" rel="noreferrer">
+          NapiConfig на Armbian, Debian, Ubuntu
+        </a>
+      </b>{" "}
+      веб-конфигуратор теперь ставится одним пакетом (Хабр)
+    </li>
+
+    <li>
+      <b className={styles.accent}>
         <a href="https://habr.com/ru/companies/meta-catalog/articles/1114868/" target="_blank" rel="noreferrer">
           Промышленный L2-коммутатор на Linux
         </a>

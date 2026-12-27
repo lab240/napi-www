@@ -5,6 +5,28 @@ sidebar_position: 1
 
 # Наши статьи
 
+## Статья о портировании FreeBSD на NAPI2 с помощью ИИ-ассистента Claude
+
+- Источник: Статья на Хабр
+- Автор: Дмитрий Новиков (@dmnovikov)
+- Дата публикации: 20 дек 2026
+- Название: Как Claude за три вечера портировал FreeBSD на промышленный одноплатник NAPI2
+
+>[**Ссылка**](https://habr.com/ru/companies/meta-catalog/articles/1117056/)
+
+---
+
+## Статья о веб-конфигураторе NapiConfig для Armbian, Debian, Ubuntu и NapiLinux
+
+- Источник: Статья на Хабр
+- Автор: Дмитрий Новиков (@dmnovikov)
+- Дата публикации: 9 дек 2026
+- Название: Знакомим с веб-конфигуратором NapiConfig под Armbian, Debian, Ubuntu и NapiLinux для промышленного применения
+
+>[**Ссылка**](https://habr.com/ru/companies/meta-catalog/articles/1116616/)
+
+---
+
 ## Статья о промышленном L2-коммутаторе на Linux с кольцом MRP и синхронизацией PTP
 
 - Источник: Статья на Хабр
